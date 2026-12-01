@@ -1,0 +1,39 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+@font-face {
+	font-family: "Founders";
+	src: url("../fonts/Founder-Light-BF64d30a7d65af2.otf");
+	font-weight: 400;
+}
+
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+
+p {
+	margin: 0;
+}
+
+
+:root {
+	--bg-dorado: #a19766;
+	--dorado: #a19766;
+
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+	font-family: "Playfair Display", serif;
+	font-weight: 400;
+}
+
+p{
+	font-family: "Founders", serif;
+	font-weight: 400;
+}
