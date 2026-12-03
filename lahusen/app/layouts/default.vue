@@ -1,5 +1,7 @@
 <script setup>
 import BotonWpp from '~/components/layouts/BotonWpp.vue';
+import Footer from '~/components/layouts/footer/Footer.vue';
+
 
 </script>
 
@@ -12,7 +14,7 @@ import BotonWpp from '~/components/layouts/BotonWpp.vue';
             <slot />
         </main>
         <footer>
-            
+            <Footer />
         </footer>
     </div>
 </template>
