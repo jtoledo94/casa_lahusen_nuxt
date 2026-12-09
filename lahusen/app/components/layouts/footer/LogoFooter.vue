@@ -3,7 +3,7 @@
 </script>
 
 <template>
-    <div class="contenedor_logo_footer ">
+    <div class="contenedor_logo_footer">
         <img src="/imgs/logos/logo_blanco_fuerte.png" alt="Logotipo de Casa Lahusen">
     </div>
 </template>
