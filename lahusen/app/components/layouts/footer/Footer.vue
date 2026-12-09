@@ -1,12 +1,16 @@
 <script setup>
+import InformacionFooter from './InformacionFooter.vue';
 import LogoFooter from './LogoFooter.vue';
 
 </script>
 
 <template>
-    <div class="row">
+    <div class="row container">
         <div class="col">
             <LogoFooter />
+        </div>
+        <div class="col">
+            <InformacionFooter />
         </div>
         <!-- <div class="col">
             <div>
