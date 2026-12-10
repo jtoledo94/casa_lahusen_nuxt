@@ -1,10 +1,10 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
-@font-face {
+/* @font-face {
 	font-family: "Founders";
 	src: url("../fonts/Founder-Light-BF64d30a7d65af2.otf");
 	font-weight: 400;
-}
+} */
 
 * {
 	box-sizing: border-box;

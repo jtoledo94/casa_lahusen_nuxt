@@ -1,6 +1,7 @@
 <script setup>
 import BotonWpp from '~/components/layouts/BotonWpp.vue';
 import Footer from '~/components/layouts/footer/Footer.vue';
+import Navbar from '~/components/layouts/navbar/Navbar.vue';
 
 
 </script>
@@ -8,6 +9,7 @@ import Footer from '~/components/layouts/footer/Footer.vue';
 <template>
     <div>
         <header>
+            <Navbar />
             <boton-wpp />
         </header>
         <main>
