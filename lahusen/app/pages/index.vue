@@ -2,6 +2,6 @@
 
 <template>
     <div class="text-danger">
-        lahusen
+        <Mantenimiento />
     </div>
 </template>    
