@@ -29,9 +29,9 @@ const navbarHover = ref(false);
             <div class="collapse navbar-collapse justify-content-center p-2" id="navbarSupportedContent">
                 <div>
 
-                    <h2 class="text-center fs-2 titulo">Casa Lahusen</h2>
+                    <h1 class="text-center fs-2 titulo">CASA LAHUSEN</h1>
 
-                    <ul class="navbar-nav me-auto mb-2 mb-lg-0 d-flex">
+                    <!-- <ul class="navbar-nav me-auto mb-2 mb-lg-0 d-flex">
                         <li class="nav-item">
                             <NuxtLink to="/" class="nav-link">Home</NuxtLink>
                         </li>
@@ -56,7 +56,7 @@ const navbarHover = ref(false);
                         <li class="nav-item">
                             <NuxtLink to="/contacto" class="nav-link">Contacto</NuxtLink>
                         </li>
-                    </ul>
+                    </ul> -->
                 </div>
             </div>
             <div class=" d-none d-lg-block ">
@@ -110,5 +110,8 @@ nav:hover .botones_nav {
 
 .titulo {
     letter-spacing: 5px;
+    font-family: 'Raleway', sans-serif !important;
+	font-weight: 400;
 }
+
 </style>
