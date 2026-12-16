@@ -61,7 +61,7 @@ const navbarHover = ref(false);
             </div>
             <div class=" d-none d-lg-block ">
                 <div class="d-flex gap-3">
-                    <BotonCarrito class="botones_nav" />
+                    <!-- <BotonCarrito class="botones_nav" /> -->
                     <BotonReservar class="botones_nav" />
                 </div>
             </div>
