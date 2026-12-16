@@ -20,7 +20,7 @@
 }
 
 .bg {
-    background-image: url(/imgs/mantenimiento/imagen.webp);
+    background-image: url(/imgs/mantenimiento/imagen2.webp);
     background-position: center;
     background-size: cover;
     height: 964px;
