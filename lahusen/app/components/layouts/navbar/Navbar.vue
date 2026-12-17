@@ -29,14 +29,14 @@ const navbarHover = ref(false);
             <div class="collapse navbar-collapse justify-content-center p-2" id="navbarSupportedContent">
                 <div>
 
-                    <h1 class="text-center fs-2 titulo">CASA LAHUSEN</h1>
+                    <h1 class="text-center fs-2 titulo"><NuxtLink class="text-reset text-decoration-none" to="/">CASA LAHUSEN</NuxtLink> </h1>
 
-                    <!-- <ul class="navbar-nav me-auto mb-2 mb-lg-0 d-flex">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0 d-flex">
                         <li class="nav-item">
                             <NuxtLink to="/" class="nav-link">Home</NuxtLink>
                         </li>
                         <li class="nav-item">
-                            <NuxtLink to="/sobre-nosotros" class="nav-link">Nosotros</NuxtLink>
+                            <NuxtLink to="/habitaciones" class="nav-link">Habitaciones</NuxtLink>
                         </li>
                         <li class="nav-item">
                             <NuxtLink to="/alojamientos" class="nav-link">Alojamientos</NuxtLink>
@@ -56,7 +56,7 @@ const navbarHover = ref(false);
                         <li class="nav-item">
                             <NuxtLink to="/contacto" class="nav-link">Contacto</NuxtLink>
                         </li>
-                    </ul> -->
+                    </ul>
                 </div>
             </div>
             <div class=" d-none d-lg-block ">
